@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Oluwadare Esther Oreofeoluwa — Creative Portfolio" />
+  <title>Oluwadare Esther Oreofeoluwa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas for constellation background -->
+  <canvas id="constellation-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__initials">OEO</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#skills" class="nav__link">Skills</a></li>
+      <li><a href="#projects" class="nav__link">Projects</a></li>
+      <li><a href="#experience" class="nav__link">Experience</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+    <button class="nav__menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-menu__link">About</a></li>
+      <li><a href="#skills" class="mobile-menu__link">Skills</a></li>
+      <li><a href="#projects" class="mobile-menu__link">Projects</a></li>
+      <li><a href="#experience" class="mobile-menu__link">Experience</a></li>
+      <li><a href="#contact" class="mobile-menu__link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Hello, I am</p>
+      <h1 class="hero__name">
+        Oluwadare<br />
+        <em>Esther</em><br />
+        Oreofeoluwa
+      </h1>
+      <div class="hero__roles">
+        <span class="hero__role-prefix">I craft</span>
+        <div class="hero__role-rotator">
+          <span class="hero__role active">Digital Experiences</span>
+          <span class="hero__role">Visual Stories</span>
+          <span class="hero__role">Web Solutions</span>
+          <span class="hero__role">Creative Design</span>
+        </div>
+      </div>
+      <p class="hero__bio">
+        A software engineer and creative developer passionate about building
+        elegant, human-centred digital products that leave a lasting impression.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__orb"></div>
+      <div class="hero__card">
+        <div class="hero__card-avatar">
+          <div class="hero__avatar-placeholder">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="30" r="18" fill="#A78BFA" opacity="0.6"/>
+              <ellipse cx="40" cy="68" rx="26" ry="16" fill="#A78BFA" opacity="0.4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="hero__card-info">
+          <span class="hero__card-name">Esther O.</span>
+          <span class="hero__card-title">Software Engineer</span>
+        </div>
+        <div class="hero__card-stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="3">0</span>
+            <span class="hero__stat-label">Years Exp.</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="20">0</span>
+            <span class="hero__stat-label">Projects</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="15">0</span>
+            <span class="hero__stat-label">Clients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Who I Am</span>
+        <h2 class="section__title">About <em>Me</em></h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="about__lead">
+            I'm Esther — a creative developer and designer who believes that
+            beautiful things should also work beautifully.
+          </p>
+          <p class="about__body">
+            Based in Nigeria, I blend aesthetic sensibility with technical rigour
+            to build digital products that feel intuitive, look stunning, and
+            perform at their best. My work sits at the crossroads of design
+            and engineering — where pixels meet purpose.
+          </p>
+          <p class="about__body">
+            When I'm not writing code or crafting interfaces, you'll find me
+            exploring the intersection of art and technology, mentoring aspiring
+            developers, or hunting for the perfect cup of coffee.
+          </p>
+          <div class="about__highlights">
+            <div class="about__highlight">
+              <span class="about__highlight-icon">🎓</span>
+              <div>
+                <strong>Education</strong>
+                <span>B.Eng. Software Engineering</span>
+              </div>
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon">🏫</span>
+              <div>
+                <strong>University</strong>
+                <span>Caleb University, Lagos</span>
+              </div>
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>Lagos, Nigeria</span>
+              </div>
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon">💼</span>
+              <div>
+                <strong>Availability</strong>
+                <span>Open to opportunities</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn--primary" style="margin-top:2rem; display:inline-flex;">Let's Work Together</a>
+        </div>
+        <div class="about__visual">
+          <div class="about__image-frame">
+            <div class="about__image-placeholder">
+              <svg viewBox="0 0 300 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="380" rx="16" fill="url(#grad1)"/>
+                <circle cx="150" cy="140" r="65" fill="#A78BFA" opacity="0.3"/>
+                <circle cx="150" cy="140" r="45" fill="#A78BFA" opacity="0.5"/>
+                <ellipse cx="150" cy="290" rx="90" ry="55" fill="#A78BFA" opacity="0.25"/>
+                <text x="150" y="355" text-anchor="middle" fill="#A78BFA" font-family="Playfair Display" font-size="14" opacity="0.7">Oluwadare Esther</text>
+                <defs>
+                  <linearGradient id="grad1" x1="0" y1="0" x2="300" y2="380" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#131829"/>
+                    <stop offset="100%" stop-color="#1E1040"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="about__badge about__badge--top">
+              <span>✨</span> Open to Work
+            </div>
+            <div class="about__badge about__badge--bottom">
+              <span>🌍</span> Nigeria
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">What I Do</span>
+        <h2 class="section__title">Skills &amp; <em>Expertise</em></h2>
+      </div>
+      <div class="skills__grid">
+        <div class="skill-card" data-aos="fade-up" data-delay="0">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="4" y="4" width="32" height="32" rx="6" stroke="#A78BFA" stroke-width="2"/><polyline points="13,20 18,25 27,15" stroke="#F4A740" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="skill-card__title">Frontend Development</h3>
+          <p class="skill-card__desc">Building responsive, performant web applications with clean, maintainable code.</p>
+          <div class="skill-card__tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>TypeScript</span>
+          </div>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-delay="100">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" stroke="#6EE7B7" stroke-width="2"/><circle cx="20" cy="20" r="5" fill="#6EE7B7" opacity="0.5"/><line x1="20" y1="6" x2="20" y2="34" stroke="#6EE7B7" stroke-width="1.5"/><line x1="6" y1="20" x2="34" y2="20" stroke="#6EE7B7" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="skill-card__title">UI/UX Design</h3>
+          <p class="skill-card__desc">Crafting intuitive interfaces and seamless user experiences from wireframe to prototype.</p>
+          <div class="skill-card__tags">
+            <span>Figma</span><span>Adobe XD</span><span>Prototyping</span><span>User Research</span>
+          </div>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-delay="200">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="10" width="28" height="20" rx="4" stroke="#F4A740" stroke-width="2"/><polyline points="6,16 20,24 34,16" stroke="#F4A740" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="skill-card__title">Backend Development</h3>
+          <p class="skill-card__desc">Designing and building robust server-side logic, APIs, and database architectures.</p>
+          <div class="skill-card__tags">
+            <span>Node.js</span><span>Python</span><span>REST APIs</span><span>SQL</span><span>MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-delay="300">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 6L34 14V26L20 34L6 26V14L20 6Z" stroke="#A78BFA" stroke-width="2"/><path d="M20 6V34M6 14L34 26M34 14L6 26" stroke="#A78BFA" stroke-width="1" opacity="0.5"/></svg>
+          </div>
+          <h3 class="skill-card__title">Brand & Identity</h3>
+          <p class="skill-card__desc">Developing cohesive visual identities, typography systems, and brand guidelines.</p>
+          <div class="skill-card__tags">
+            <span>Illustrator</span><span>Photoshop</span><span>Branding</span><span>Logo Design</span>
+          </div>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-delay="400">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="8" width="28" height="8" rx="2" stroke="#6EE7B7" stroke-width="2"/><rect x="6" y="24" width="28" height="8" rx="2" stroke="#6EE7B7" stroke-width="2" opacity="0.5"/><line x1="20" y1="16" x2="20" y2="24" stroke="#6EE7B7" stroke-width="2"/></svg>
+          </div>
+          <h3 class="skill-card__title">Version Control & DevOps</h3>
+          <p class="skill-card__desc">Managing codebases, CI/CD pipelines, and deploying scalable cloud applications.</p>
+          <div class="skill-card__tags">
+            <span>Git</span><span>GitHub</span><span>Docker</span><span>Vercel</span><span>Netlify</span>
+          </div>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-delay="500">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="10" stroke="#F4A740" stroke-width="2"/><path d="M20 10V20L27 27" stroke="#F4A740" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="skill-card__title">Project Management</h3>
+          <p class="skill-card__desc">Leading cross-functional teams, managing timelines, and delivering projects on schedule.</p>
+          <div class="skill-card__tags">
+            <span>Agile</span><span>Scrum</span><span>Notion</span><span>Jira</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">My Work</span>
+        <h2 class="section__title">Featured <em>Projects</em></h2>
+      </div>
+      <div class="projects__grid">
+
+        <article class="project-card project-card--featured">
+          <div class="project-card__media">
+            <div class="project-card__preview" style="background: linear-gradient(135deg, #1E1040 0%, #0D1B4B 100%);">
+              <svg viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                <rect x="40" y="30" width="320" height="180" rx="10" fill="#0A0E1A" stroke="#A78BFA" stroke-width="1" opacity="0.8"/>
+                <rect x="60" y="50" width="160" height="12" rx="3" fill="#A78BFA" opacity="0.6"/>
+                <rect x="60" y="72" width="100" height="8" rx="3" fill="#F0EEE9" opacity="0.3"/>
+                <rect x="60" y="100" width="280" height="80" rx="6" fill="#131829"/>
+                <rect x="70" y="110" width="80" height="60" rx="4" fill="#A78BFA" opacity="0.2"/>
+                <rect x="165" y="110" width="80" height="60" rx="4" fill="#6EE7B7" opacity="0.15"/>
+                <rect x="260" y="110" width="70" height="60" rx="4" fill="#F4A740" opacity="0.15"/>
+                <rect x="60" y="195" width="60" height="6" rx="3" fill="#6EE7B7" opacity="0.6"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project-card__year">2024</span>
+              <span class="project-card__type">Web App</span>
+            </div>
+            <h3 class="project-card__title">FinTrack Dashboard</h3>
+            <p class="project-card__desc">
+              A comprehensive personal finance tracking application with real-time analytics,
+              budget forecasting, and AI-powered spending insights. Built for clarity and speed.
+            </p>
+            <div class="project-card__stack">
+              <span>React</span><span>Node.js</span><span>Chart.js</span><span>MongoDB</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link project-card__link--primary">View Project →</a>
+              <a href="#" class="project-card__link">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__media">
+            <div class="project-card__preview" style="background: linear-gradient(135deg, #0D2818 0%, #0A1A1A 100%);">
+              <svg viewBox="0 0 400 240" fill="none" style="width:100%;height:100%;">
+                <circle cx="200" cy="120" r="70" stroke="#6EE7B7" stroke-width="1" opacity="0.4"/>
+                <circle cx="200" cy="120" r="45" stroke="#6EE7B7" stroke-width="1" opacity="0.6"/>
+                <circle cx="200" cy="120" r="20" fill="#6EE7B7" opacity="0.3"/>
+                <line x1="130" y1="120" x2="270" y2="120" stroke="#6EE7B7" stroke-width="0.5" opacity="0.5"/>
+                <line x1="200" y1="50" x2="200" y2="190" stroke="#6EE7B7" stroke-width="0.5" opacity="0.5"/>
+                <circle cx="250" cy="80" r="6" fill="#F4A740" opacity="0.8"/>
+                <circle cx="155" cy="160" r="6" fill="#A78BFA" opacity="0.8"/>
+                <circle cx="240" cy="165" r="4" fill="#6EE7B7" opacity="0.8"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project-card__year">2024</span>
+              <span class="project-card__type">Mobile App</span>
+            </div>
+            <h3 class="project-card__title">MapMate – Travel Planner</h3>
+            <p class="project-card__desc">
+              An interactive travel planning mobile app with collaborative itineraries,
+              offline maps, and local discovery features.
+            </p>
+            <div class="project-card__stack">
+              <span>React Native</span><span>Firebase</span><span>Maps API</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link project-card__link--primary">View Project →</a>
+              <a href="#" class="project-card__link">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__media">
+            <div class="project-card__preview" style="background: linear-gradient(135deg, #2A1510 0%, #1A0A20 100%);">
+              <svg viewBox="0 0 400 240" fill="none" style="width:100%;height:100%;">
+                <rect x="50" y="40" width="120" height="160" rx="8" fill="#F4A740" opacity="0.1" stroke="#F4A740" stroke-width="1" opacity="0.4"/>
+                <rect x="60" y="55" width="100" height="8" rx="2" fill="#F4A740" opacity="0.5"/>
+                <rect x="60" y="72" width="70" height="6" rx="2" fill="#F0EEE9" opacity="0.3"/>
+                <rect x="60" y="88" width="100" height="60" rx="4" fill="#F4A740" opacity="0.1"/>
+                <rect x="60" y="158" width="50" height="6" rx="2" fill="#F4A740" opacity="0.6"/>
+                <rect x="195" y="40" width="155" height="75" rx="8" fill="#A78BFA" opacity="0.1" stroke="#A78BFA" stroke-width="1" opacity="0.4"/>
+                <rect x="210" y="55" width="80" height="40" rx="4" fill="#A78BFA" opacity="0.15"/>
+                <rect x="210" y="100" width="120" height="6" rx="2" fill="#F0EEE9" opacity="0.3"/>
+                <rect x="195" y="130" width="155" height="70" rx="8" fill="#6EE7B7" opacity="0.1" stroke="#6EE7B7" stroke-width="1" opacity="0.4"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project-card__year">2023</span>
+              <span class="project-card__type">E-Commerce</span>
+            </div>
+            <h3 class="project-card__title">Adire Collective Store</h3>
+            <p class="project-card__desc">
+              A full-stack e-commerce platform celebrating Nigerian Adire textile art,
+              with custom CMS and seamless payment integration.
+            </p>
+            <div class="project-card__stack">
+              <span>Next.js</span><span>Stripe</span><span>Sanity CMS</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link project-card__link--primary">View Project →</a>
+              <a href="#" class="project-card__link">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__media">
+            <div class="project-card__preview" style="background: linear-gradient(135deg, #0A1828 0%, #111028 100%);">
+              <svg viewBox="0 0 400 240" fill="none" style="width:100%;height:100%;">
+                <rect x="60" y="35" width="280" height="170" rx="10" fill="#0A0E1A" stroke="#6EE7B7" stroke-width="0.8" opacity="0.5"/>
+                <rect x="75" y="50" width="200" height="10" rx="3" fill="#6EE7B7" opacity="0.7"/>
+                <rect x="75" y="68" width="140" height="6" rx="2" fill="#F0EEE9" opacity="0.2"/>
+                <polyline points="75,160 110,130 145,145 185,100 220,115 255,80 285,90 315,70" stroke="#6EE7B7" stroke-width="2" fill="none" opacity="0.8"/>
+                <polyline points="75,180 110,170 145,165 185,155 220,150 255,140 285,145 315,135" stroke="#A78BFA" stroke-width="1.5" fill="none" opacity="0.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project-card__year">2023</span>
+              <span class="project-card__type">Data Viz</span>
+            </div>
+            <h3 class="project-card__title">EduMetrics Platform</h3>
+            <p class="project-card__desc">
+              An educational analytics dashboard helping schools track student performance,
+              identify at-risk learners, and improve outcomes with actionable data.
+            </p>
+            <div class="project-card__stack">
+              <span>Vue.js</span><span>D3.js</span><span>Python</span><span>PostgreSQL</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link project-card__link--primary">View Project →</a>
+              <a href="#" class="project-card__link">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Timeline -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">My Journey</span>
+        <h2 class="section__title">Experience &amp; <em>Education</em></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline__thread"></div>
+
+        <div class="timeline__item timeline__item--left" data-aos="fade-right">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__period">2024 – Present</span>
+            <h3 class="timeline__role">Senior Frontend Developer</h3>
+            <span class="timeline__org">TechBridge Solutions · Lagos</span>
+            <p class="timeline__detail">
+              Leading frontend architecture for enterprise SaaS products. Mentoring junior
+              developers, establishing design systems, and driving a 40% improvement in
+              page load performance.
+            </p>
+            <div class="timeline__tags"><span>React</span><span>TypeScript</span><span>Design Systems</span></div>
+          </div>
+        </div>
+
+        <div class="timeline__item timeline__item--right" data-aos="fade-left">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__period">2022 – 2024</span>
+            <h3 class="timeline__role">Full Stack Developer</h3>
+            <span class="timeline__org">CreativeHub Agency · Remote</span>
+            <p class="timeline__detail">
+              Built and shipped 12+ client projects across e-commerce, fintech, and
+              edtech verticals. Collaborated with international design teams to deliver
+              pixel-perfect implementations.
+            </p>
+            <div class="timeline__tags"><span>Node.js</span><span>React</span><span>MongoDB</span></div>
+          </div>
+        </div>
+
+        <div class="timeline__item timeline__item--left" data-aos="fade-right">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__period">2021 – 2022</span>
+            <h3 class="timeline__role">Software Engineering Intern</h3>
+            <span class="timeline__org">Pixel Studio · Lagos</span>
+            <p class="timeline__detail">
+              Developed and maintained web application features, designed UI wireframes and
+              prototypes, and participated in code reviews. Gained hands-on experience
+              in the full software development lifecycle.
+            </p>
+            <div class="timeline__tags"><span>Figma</span><span>User Research</span><span>Prototyping</span></div>
+          </div>
+        </div>
+
+        <div class="timeline__item timeline__item--right" data-aos="fade-left">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__period">2017 – 2021</span>
+            <h3 class="timeline__role">B.Eng. Software Engineering</h3>
+            <span class="timeline__org">Caleb University, Lagos · First Class Honours</span>
+            <p class="timeline__detail">
+              Graduated with distinction. Specialised in software design, algorithms, and
+              human-computer interaction. Final year project: an AI-powered accessibility
+              tool for visually impaired users — commended by the faculty board.
+            </p>
+            <div class="timeline__tags"><span>Software Engineering</span><span>HCI</span><span>Caleb University</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Kind Words</span>
+        <h2 class="section__title">What People <em>Say</em></h2>
+      </div>
+      <div class="testimonials__track-wrapper">
+        <div class="testimonials__track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__quote">
+              "Esther transformed our outdated platform into something genuinely beautiful
+              and performant. Her attention to detail and ability to balance design with
+              technical constraints is extraordinary."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">AO</div>
+              <div>
+                <strong>Adewale Okonkwo</strong>
+                <span>CEO, TechBridge Solutions</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__quote">
+              "Working with Esther was seamless. She understood our vision immediately
+              and delivered work that exceeded every expectation. A true professional
+              and creative powerhouse."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">SC</div>
+              <div>
+                <strong>Sarah Chen</strong>
+                <span>Product Lead, CreativeHub</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__quote">
+              "Esther's ability to communicate complex technical concepts clearly while
+              delivering elegant code made our collaboration effortless. I'd work with
+              her again in a heartbeat."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">BI</div>
+              <div>
+                <strong>Bola Ibiyemi</strong>
+                <span>Founder, Adire Collective</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__quote">
+              "From the first call to final delivery, Esther demonstrated rare empathy
+              for end users combined with deep technical skill. Our engagement metrics
+              improved significantly after her redesign."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">EM</div>
+              <div>
+                <strong>Emeka Madu</strong>
+                <span>Head of Product, EduMetrics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__controls">
+          <button class="testimonials__btn" id="testimPrev" aria-label="Previous">←</button>
+          <div class="testimonials__dots" id="testimDots"></div>
+          <button class="testimonials__btn" id="testimNext" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Let's Talk</span>
+        <h2 class="section__title">Get In <em>Touch</em></h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p class="contact__lead">
+            Have a project in mind, an opportunity to share, or just want to say hi?
+            I'd love to hear from you.
+          </p>
+          <div class="contact__details">
+            <a href="mailto:Oluwadaree796@gmail.com" class="contact__detail">
+              <span class="contact__detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <div>
+                <span class="contact__detail-label">Email</span>
+                <span class="contact__detail-value">Oluwadaree796@gmail.com</span>
+              </div>
+            </a>
+            <div class="contact__detail">
+              <span class="contact__detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <span class="contact__detail-label">Location</span>
+                <span class="contact__detail-value">Lagos, Nigeria</span>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <div>
+                <span class="contact__detail-label">Response Time</span>
+                <span class="contact__detail-value">Within 24 hours</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact__social">
+            <a href="#" class="contact__social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+            </a>
+            <a href="#" class="contact__social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="#" class="contact__social-link" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="contact__social-link" aria-label="Behance">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.443 5.35c.639 0 1.23.05 1.77.198.541.099.984.297 1.377.544.394.247.689.594.885 1.039.197.445.296.99.296 1.583 0 .693-.148 1.286-.493 1.731-.296.446-.739.841-1.329 1.138.789.247 1.378.693 1.771 1.286.394.594.591 1.336.591 2.178 0 .693-.148 1.287-.394 1.781a3.909 3.909 0 01-1.082 1.286 4.558 4.558 0 01-1.573.742c-.591.148-1.23.247-1.87.247H0V5.35h7.443zm-.394 5.55c.541 0 .984-.148 1.329-.395.345-.247.493-.643.493-1.188 0-.297-.05-.544-.148-.742a1.133 1.133 0 00-.394-.494 1.631 1.631 0 00-.59-.247 3.508 3.508 0 00-.74-.05H2.955V10.9h4.094zm.197 5.798c.296 0 .541-.05.788-.099.247-.05.493-.148.69-.297.197-.148.345-.346.493-.594.099-.247.197-.544.197-.89 0-.693-.197-1.188-.591-1.534-.394-.297-.886-.445-1.525-.445H2.955v3.859h4.291zM16.71 17.5c.394.395.984.594 1.77.594.542 0 1.034-.148 1.427-.395.394-.247.64-.544.738-.841h2.464c-.394 1.237-1.033 2.128-1.869 2.673-.836.495-1.869.742-3.05.742-.836 0-1.574-.148-2.26-.395a4.741 4.741 0 01-1.721-1.088 4.97 4.97 0 01-1.083-1.73c-.246-.692-.394-1.435-.394-2.277 0-.791.148-1.534.394-2.227a5.2 5.2 0 011.083-1.731 4.966 4.966 0 011.72-1.138c.69-.247 1.427-.395 2.261-.395.935 0 1.77.198 2.459.544a4.65 4.65 0 011.672 1.435c.443.594.788 1.287.984 2.03.196.742.246 1.534.197 2.375H15.38c0 .89.296 1.633.886 2.028l-.147-.204zm3.048-5.5c-.344-.346-.886-.544-1.574-.544-.443 0-.836.099-1.131.247-.296.198-.541.396-.69.644a2.44 2.44 0 00-.344.841c-.05.247-.099.494-.099.692h4.538c-.099-.742-.344-1.286-.7-1.88zM15.038 5.35h5.57V6.93h-5.57V5.35z"/></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Jane Doe" required />
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="jane@example.com" required />
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" required />
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project…" rows="5" required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <span class="btn__text">Send Message</span>
+            <span class="btn__loader" hidden>
+              <svg class="spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </span>
+          </button>
+          <div class="form-success" id="formSuccess" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Message sent! I'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="footer__logo">OEO</span>
+          <p class="footer__tagline">Building beautiful things, one line at a time.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer__copy">© 2025 Oluwadare Esther Oreofeoluwa · B.Eng. Software Engineering, Caleb University · All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
